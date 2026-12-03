@@ -1,0 +1,2 @@
+compras = [tomate, alface, cebola, arroz, feijao]
+for 
